@@ -31,13 +31,13 @@ const MAX_CASH_SHARE = 0.1;
 /** A candidate's real SOL reserve must be at least this deep (keeps the 1% size cap usable). */
 const MIN_REAL_RESERVE = (LAMPORTS_PER_SOL * 3n) / 2n; // 1.5 SOL
 /** Activity a coin must show before it can be bought at all. */
-const MIN_TRADES = 12;
+const MIN_TRADES = 20;
 /** Slots a coin must have existed before it can be bought (no launch sniping). */
 const MIN_AGE_SLOTS = 60;
 /** Buy-side share of recent quote flow a candidate needs. */
-const MIN_BUY_SHARE = 0.62;
+const MIN_BUY_SHARE = 0.68;
 /** Price must be at least this much above its lookback sample. */
-const MIN_MOMENTUM = 0.03;
+const MIN_MOMENTUM = 0.05;
 /** Lookback, in slots, for the momentum comparison. */
 const LOOKBACK_SLOTS = 50;
 /** Relaxed flow bar for the breadth fallback (see below). */
